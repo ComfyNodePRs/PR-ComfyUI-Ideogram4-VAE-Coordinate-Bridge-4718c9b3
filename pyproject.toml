@@ -1,0 +1,24 @@
+[project]
+name = "ideogram4-vae-coordinate-bridge"
+version = "1.0.0"
+description = "A standalone ComfyUI node that bridges Ideogram 4 model latents to the connected Flux.2 VAE normalization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    { name = "wcde" },
+]
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Repository = "https://github.com/wcde/ComfyUI-Ideogram4-VAE-Coordinate-Bridge"
+Documentation = "https://github.com/wcde/ComfyUI-Ideogram4-VAE-Coordinate-Bridge#readme"
+"Bug Tracker" = "https://github.com/wcde/ComfyUI-Ideogram4-VAE-Coordinate-Bridge/issues"
+
+[tool.comfy]
+PublisherId = "wcde"
+DisplayName = "Ideogram 4 VAE Coordinate Bridge"
